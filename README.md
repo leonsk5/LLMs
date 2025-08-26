@@ -27,5 +27,11 @@ Aqui a gente fala de **LLMs, algoritmos e inteligência artificial**:
 ```bash
 git clone https://github.com/seu-usuario/seu-repo.git
 cd seu-repo
-pip install -r requirements.txt
-python main.py
+# via terminal do seu IDE
+pip install -qU "langchain[mistralai]"
+pip install "langserve[all]"
+# para rodar o servidor 
+python servidor.py
+# para acessar o tradutor
+http://localhost:8000/tradutor/playground
+
